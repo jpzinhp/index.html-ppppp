@@ -1,5 +1,9 @@
 # Aivio-ia
 
+> **Novo: [`orbia-ai/`](orbia-ai/README.md)**: ORBIA AI, plataforma freemium de IA em pt-BR
+> (Next.js + Supabase + Vercel AI SDK). É um app independente: na Vercel, crie um projeto separado com
+> *Root Directory* = `orbia-ai`. Configuração completa em `orbia-ai/README.md`.
+
 `index.html` é o app em produção — um arquivo único (HTML+CSS+JS), sem
 build, sem backend. É isso que fica publicado no Vercel a partir deste
 repositório. Busca comércios sem site no OpenStreetMap (Nominatim +
